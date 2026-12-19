@@ -1,0 +1,95 @@
+{
+ "hospitales_tercer_nivel": 11,
+ "ciudades_tercer_nivel": [
+  "Rafaela",
+  "Reconquista",
+  "Rosario",
+  "Santa Fe",
+  "Venado Tuerto"
+ ],
+ "hospitales_segundo_nivel": 124,
+ "poblacion_kontur": 3698000,
+ "localidades": 383,
+ "por_clase_tercer_nivel": {
+  "0-30": 61.6,
+  "30-60": 20.9,
+  "60-90": 11.3,
+  "90-120": 3.7,
+  "120-mas": 2.4
+ },
+ "pct_mas_60_tercer": 17.5,
+ "pct_mas_90_tercer": 6.2,
+ "pct_mas_120_tercer": 2.4,
+ "personas_mas_60_tercer": 646000,
+ "personas_mas_120_tercer": 89000,
+ "pct_mas_60_cualquiera": 0.5,
+ "pct_mas_30_cualquiera": 4.8,
+ "localidades_mas_60_tercer": 148,
+ "localidades_mas_120_tercer": 21,
+ "localidades_mas_180_tercer": 7,
+ "mas_lejanas": [
+  {
+   "fna": "Gato Colorado",
+   "nom_depto": "9 de Julio",
+   "min3": 257.0
+  },
+  {
+   "fna": "Gregoria Pérez de Denis",
+   "nom_depto": "9 de Julio",
+   "min3": 242.0
+  },
+  {
+   "fna": "Santa Margarita",
+   "nom_depto": "9 de Julio",
+   "min3": 233.0
+  },
+  {
+   "fna": "Villa Minetti",
+   "nom_depto": "9 de Julio",
+   "min3": 205.0
+  },
+  {
+   "fna": "San Bernardo",
+   "nom_depto": "9 de Julio",
+   "min3": 194.0
+  },
+  {
+   "fna": "Pozo Borrado",
+   "nom_depto": "9 de Julio",
+   "min3": 187.0
+  },
+  {
+   "fna": "Los Amores",
+   "nom_depto": "Vera",
+   "min3": 182.0
+  },
+  {
+   "fna": "Cañada Ombú",
+   "nom_depto": "Vera",
+   "min3": 163.0
+  }
+ ],
+ "max_min_tercer": 257,
+ "max_min_cualquiera": 70,
+ "deptos_mediana_min_tercer": {
+  "9 de Julio": 190,
+  "San Javier": 115,
+  "San Cristóbal": 101,
+  "San Justo": 89,
+  "Belgrano": 87,
+  "Vera": 81,
+  "San Martín": 77,
+  "Garay": 71,
+  "San Jerónimo": 60,
+  "Caseros": 58,
+  "Constitución": 54,
+  "Iriondo": 51,
+  "General López": 46,
+  "General Obligado": 43,
+  "Las Colonias": 42,
+  "Castellanos": 38,
+  "La Capital": 30,
+  "San Lorenzo": 27,
+  "Rosario": 20
+ }
+}

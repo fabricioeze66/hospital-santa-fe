@@ -1,0 +1,19 @@
+¿Cuánto tardás en llegar a un hospital de alta complejidad?
+
+En la provincia de Santa Fe hay 11 hospitales públicos de tercer nivel, es decir, de alta complejidad, y están en solo 5 ciudades: Rosario, Santa Fe, Rafaela, Reconquista y Venado Tuerto. Calculamos cuánto se tarda en auto desde cada lugar de la provincia hasta el más cercano, por rutas y caminos.
+
+Unas 650 mil personas, el 17,5 % de la provincia, viven a más de 1 hora.
+En el departamento 9 de Julio, la mitad de las localidades queda a más de 3 horas. Gato Colorado, en el límite con Chaco, tarda 4 h 17.
+En el departamento Rosario la mitad llega en 20 min.
+En cambio, el 99,5 % llega en menos de 1 hora a algún hospital con internación. El hospital está cerca: lo que queda lejos es la alta complejidad.
+
+En la primera placa está el mapa, con cada ruta y camino pintado según el tiempo. En la segunda, los números. En la tercera, las localidades más lejos y cómo se calculó.
+
+Cómo se midió: recorrido por la red vial del IGN, con 80 a 90 km/h en asfalto, 50 en ripio y 35 en tierra, sin tránsito y con caminos secos. Es un auto particular: no incluye ambulancias, aviones sanitarios, derivaciones ni sanatorios privados u hospitales de otras provincias. La población es una estimación por hexágonos de 400 m.
+
+Fuentes: Ministerio de Salud de Santa Fe, efectores públicos por nivel de atención (IDESF) · IGN · Kontur Population.
+Mapa en QGIS, diseño en Inkscape. Datos y código en github.com/fabricioeze66/hospital-santa-fe
+
+¿Cuánto tardás vos desde tu pueblo o tu ciudad? Contanos en los comentarios.
+
+#SantaFe #Salud #SaludPública #Hospitales #AltaComplejidad #Rutas #Geografía #GeografíaSocial #Cartografía #QGIS #ParaleloSur
