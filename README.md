@@ -52,6 +52,16 @@ Localidades más lejos:
 
 **Límites**: es un auto particular sin tránsito y con caminos secos; con lluvia los caminos de tierra pueden ser intransitables. No incluye ambulancias, aviones sanitarios ni derivaciones. Solo cuenta hospitales públicos santafesinos: no incluye sanatorios privados ni hospitales de otras provincias. El tercer nivel incluye tres hospitales pediátricos, que están en ciudades que también tienen hospital de adultos.
 
+## Y si se cuentan los hospitales de las provincias vecinas
+
+Después del posteo nos preguntaron qué pasa si también se cuentan los hospitales públicos de referencia, con terapia intensiva, de Entre Ríos, Chaco, Corrientes, Córdoba y Buenos Aires que quedan cerca del límite. Están en `datos/hospitales_vecinas.csv`, ubicados con OpenStreetMap.
+
+- La población a más de una hora baja del 17,5 % al 16,2 %: unas 46.000 personas menos.
+- El 6 % de los santafesinos, unas 221.000 personas en 52 localidades, tiene más cerca un hospital de otra provincia.
+- La diferencia más grande está en el norte del departamento 9 de Julio: en Gato Colorado el tiempo baja de unas 4 horas a 2.
+
+`scripts/06_con_vecinas.py` repite el cálculo con esos hospitales, `scripts/07_capa_vecinas.py` arma la capa y `scripts/08_historias_vecinas.py` las dos historias de respuesta, en `diseno/historia_06_4_vecinas_mapas.svg` y `diseno/historia_06_5_vecinas_numeros.svg`. Que un hospital esté más cerca no quiere decir que la derivación entre provincias sea simple.
+
 ## Licencia
 
 Código MIT. Diseño y mapas CC BY 4.0, citando a Paralelo Sur.

@@ -1,0 +1,134 @@
+{
+ "pct_mas_60_solo_sf": 17.5,
+ "pct_mas_60_con_vecinas": 16.2,
+ "personas_mas_60_solo_sf": 646000,
+ "personas_mas_60_con_vecinas": 600000,
+ "pct_mas_120_solo_sf": 2.4,
+ "pct_mas_120_con_vecinas": 2.3,
+ "pct_poblacion_mas_cerca_de_otra_provincia": 6.0,
+ "personas_mas_cerca_de_otra_provincia": 221000,
+ "localidades_mas_cerca_de_otra_provincia": 52,
+ "mas_ahorro": [
+  {
+   "fna": "Gato Colorado",
+   "nom_depto": "9 de Julio",
+   "min3": 257.0,
+   "minv": 124.0
+  },
+  {
+   "fna": "Gregoria Pérez de Denis",
+   "nom_depto": "9 de Julio",
+   "min3": 242.0,
+   "minv": 170.0
+  },
+  {
+   "fna": "Santa Margarita",
+   "nom_depto": "9 de Julio",
+   "min3": 233.0,
+   "minv": 175.0
+  },
+  {
+   "fna": "Barrios Acapulco y Veracruz",
+   "nom_depto": "Castellanos",
+   "min3": 59.0,
+   "minv": 3.0
+  },
+  {
+   "fna": "Frontera",
+   "nom_depto": "Castellanos",
+   "min3": 59.0,
+   "minv": 3.0
+  },
+  {
+   "fna": "Villa Josefina",
+   "nom_depto": "Castellanos",
+   "min3": 64.0,
+   "minv": 15.0
+  },
+  {
+   "fna": "Josefina",
+   "nom_depto": "Castellanos",
+   "min3": 57.0,
+   "minv": 9.0
+  },
+  {
+   "fna": "Juncal",
+   "nom_depto": "Constitución",
+   "min3": 83.0,
+   "minv": 41.0
+  },
+  {
+   "fna": "Castelar",
+   "nom_depto": "San Martín",
+   "min3": 91.0,
+   "minv": 50.0
+  },
+  {
+   "fna": "General Gelly",
+   "nom_depto": "Constitución",
+   "min3": 80.0,
+   "minv": 40.0
+  }
+ ],
+ "mas_lejanas_con_vecinas": [
+  {
+   "fna": "Villa Minetti",
+   "nom_depto": "9 de Julio",
+   "minv": 192.0
+  },
+  {
+   "fna": "Pozo Borrado",
+   "nom_depto": "9 de Julio",
+   "minv": 187.0
+  },
+  {
+   "fna": "San Bernardo",
+   "nom_depto": "9 de Julio",
+   "minv": 186.0
+  },
+  {
+   "fna": "Los Amores",
+   "nom_depto": "Vera",
+   "minv": 182.0
+  },
+  {
+   "fna": "Santa Margarita",
+   "nom_depto": "9 de Julio",
+   "minv": 175.0
+  },
+  {
+   "fna": "Gregoria Pérez de Denis",
+   "nom_depto": "9 de Julio",
+   "minv": 170.0
+  },
+  {
+   "fna": "Cañada Ombú",
+   "nom_depto": "Vera",
+   "minv": 163.0
+  },
+  {
+   "fna": "Tostado",
+   "nom_depto": "9 de Julio",
+   "minv": 160.0
+  }
+ ],
+ "max_min_con_vecinas": 192,
+ "mediana_9_de_julio_solo_sf": 190,
+ "mediana_9_de_julio_con_vecinas": 165,
+ "localidades_por_hospital_vecino": {
+  "San Francisco": 24,
+  "San Nicolás de los Arroyos": 15,
+  "Pergamino": 6,
+  "Presidencia Roque Sáenz Peña": 5,
+  "Resistencia": 2
+ },
+ "personas_por_hospital_vecino": {
+  "San Francisco": 94000,
+  "San Nicolás de los Arroyos": 63000,
+  "Pergamino": 37000,
+  "Presidencia Roque Sáenz Peña": 12000,
+  "Resistencia": 12000,
+  "Paraná": 2000,
+  "Junín": 2000
+ }
+}
